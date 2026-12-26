@@ -1,0 +1,8 @@
+[
+  {"ssid": "HomeLab-Secure", "bssid": "02:00:00:00:00:01", "channel": 36, "signal": 92, "band": "5 GHz", "security": "WPA3", "encryption": "CCMP", "auth": "SAE", "pmf": "required", "wps": false},
+  {"ssid": "HomeLab-Family", "bssid": "02:00:00:00:00:02", "channel": 6, "signal": 81, "band": "2.4 GHz", "security": "WPA2", "encryption": "CCMP", "auth": "PSK", "pmf": "disabled", "wps": true},
+  {"ssid": "HomeLab-Transition", "bssid": "02:00:00:00:00:03", "channel": 44, "signal": 74, "band": "5 GHz", "security": "WPA2/WPA3", "encryption": "CCMP", "auth": "PSK/SAE", "pmf": "capable", "wps": false},
+  {"ssid": "OldPrinter-Net", "bssid": "02:00:00:00:00:04", "channel": 1, "signal": 55, "band": "2.4 GHz", "security": "WEP", "encryption": "WEP", "auth": "Unknown", "pmf": null, "wps": null},
+  {"ssid": "Legacy-IoT", "bssid": "02:00:00:00:00:05", "channel": 11, "signal": 48, "band": "2.4 GHz", "security": "WPA/WPA2", "encryption": "TKIP", "auth": "PSK", "pmf": "disabled", "wps": true},
+  {"ssid": "Lab-Guest-Open", "bssid": "02:00:00:00:00:06", "channel": 149, "signal": 39, "band": "5 GHz", "security": "Open", "encryption": "None", "auth": "None", "pmf": null, "wps": false}
+]
